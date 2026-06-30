@@ -1,0 +1,7 @@
+hr:
+  avrbanac:
+    runtime:
+      java:
+        foo: value-from-consul
+        bar: value-from-consul
+        plugin-path: runtime-java/plugins/
